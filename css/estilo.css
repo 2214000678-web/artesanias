@@ -1,0 +1,536 @@
+* {
+    font-family: "Raleway", sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    --color-principal: #8a4b2a;
+    --color-secundario: rgb(246, 168, 95);
+    --color-fondo: #FFF8F0;
+    --color-claro: #f6e3d0;
+    --color-oscuro: rgb(94, 54, 12);
+    --color-boton: #006999;
+    font-size: 16px;
+}
+
+body {
+    color: #3b2a20;
+    background-color: var(--color-fondo);
+    line-height: 1.5;
+    margin: 0;
+}
+
+h1 {
+    color: var(--color-oscuro);
+    background-color: var(--color-secundario);
+    text-align: center;
+    font-size: 30px;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    color: var(--color-principal);
+    text-align: center;
+    text-decoration: none;
+}
+
+h3 {
+    color: var(--color-principal);
+}
+
+a {
+    color: orangered;
+}
+
+.encabezado {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+}
+
+.menu {
+    background-color: var(--color-oscuro);
+}
+
+.menu ul {
+    list-style-type: none;
+    column-count: 9;
+    column-gap: 0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.menu a {
+    display: block;
+    padding: 14px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: var(--color-secundario);
+    color: var(--color-oscuro);
+}
+
+.item-switch {
+    padding: 12px 0;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 22px;
+    vertical-align: middle;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.3s;
+    border-radius: 22px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+.switch input:checked + .slider {
+    background-color: var(--color-secundario);
+}
+
+.switch input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+body.modo-oscuro {
+    --color-principal: #f6a85f;
+    --color-secundario: #b86b35;
+    --color-fondo: #181412;
+    --color-claro: #2c2420;
+    --color-oscuro: #0f0c0a;
+    color: #f5ebe0;
+}
+
+body.modo-oscuro .seccion {
+    background-color: #231d1a;
+}
+
+body.modo-oscuro .contacto {
+    --from-bg-color: #2c2420;
+    --form-text-color: #f5ebe0;
+    --form-border-color: var(--color-secundario);
+}
+
+body.modo-oscuro .contacto > * {
+    background-color: #231d1a;
+}
+
+body.modo-oscuro .table th {
+    color: #181412;
+}
+
+.seccion {
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background-color: white;
+    border: 3px solid var(--color-secundario);
+    border-radius: .5rem;
+}
+
+.caja-inicio {
+    text-align: center;
+}
+
+.text-20 {
+    font-size: 20px;
+}
+
+.bg-claro {
+    background-color: var(--color-claro);
+    padding: 15px;
+}
+
+.centro {
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    border: 3px solid var(--color-secundario);
+    border-radius: .25rem;
+    margin-bottom: 16px;
+}
+
+.tarjetas {
+    column-count: 4;
+    column-gap: 16px;
+}
+
+/* =========================================================
+   HOVER EN TARJETAS DE PRODUCTOS Y ZOOM EN IMÁGENES
+   ========================================================= */
+
+.tarjeta {
+    background-color: var(--color-fondo);
+    border: 2px solid var(--color-secundario);
+    border-radius: .5rem;
+    padding: 15px;
+    margin-bottom: 16px;
+    break-inside: avoid;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(94, 54, 12, 0.22);
+    border-color: var(--color-principal);
+}
+
+.tarjeta img {
+    margin-bottom: 0;
+}
+
+.tarjetas-genero {
+    column-count: 4;
+}
+
+.foto-producto {
+    background-color: var(--color-claro);
+    overflow: hidden; /* Recorta la imagen cuando hace zoom */
+    border-radius: .25rem;
+}
+
+.foto-producto img {
+    height: 180px;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom suave al pasar el cursor sobre la tarjeta o la imagen */
+.tarjeta:hover .foto-producto img,
+.foto-producto img:hover {
+    transform: scale(1.1);
+}
+
+.descripcion {
+    font-size: 15px;
+    font-style: italic;
+}
+
+.precio {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--color-principal);
+}
+
+.boton-producto {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background-color: var(--color-boton);
+    border: 2px solid var(--color-boton);
+    border-radius: .25rem;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-producto:hover {
+    cursor: pointer;
+    opacity: .85;
+    transform: scale(1.02);
+}
+
+.lista-datos {
+    list-style-type: square;
+    font-size: 15px;
+}
+
+.lista-logros {
+    list-style-type: decimal-leading-zero;
+}
+
+.galeria {
+    column-count: 3;
+    column-gap: 16px;
+}
+
+.galeria img {
+    break-inside: avoid;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Zoom en imágenes de Galería y Nosotros */
+.galeria img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    z-index: 2;
+}
+
+.texto-columnas {
+    text-align: justify;
+}
+
+.testimonio-alumno {
+    background-color: var(--color-claro);
+    border: 3px solid var(--color-principal);
+    padding: 20px;
+    margin: 0 0 16px;
+    font-style: italic;
+    break-inside: avoid;
+}
+
+.testimonio-alumno p {
+    margin: 0 0 10px 0;
+}
+
+.testimonio-alumno cite {
+    display: block;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.contacto {
+    --form-text-color: #5a5a5a;
+    --from-bg-color: #EEE;
+    --form-border-color: #222;
+    --form-textbutton-color: white;
+    --form-bgbutton-color: #006999;
+
+    background-color: var(--from-bg-color);
+    border: 3px solid var(--form-border-color);
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    padding: 16px;
+}
+
+.contacto > * {
+    display: block;
+    width: 100%;
+    margin-bottom: 32px;
+    font-family: sans-serif;
+    font-size: 1rem;
+    padding: .5rem;
+    border-radius: .25rem;
+    color: var(--form-text-color);
+}
+
+.contacto > *::placeholder {
+    color: #f60;
+}
+
+.contacto input[type="submit"],
+.contacto input[type="reset"] {
+    margin-bottom: .5rem;
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+    color: var(--form-textbutton-color);
+    background-color: var(--form-bgbutton-color);
+    font-size: 1.25rem;
+}
+
+.contacto input[type="submit"]:hover,
+.contacto input[type="reset"]:hover {
+    cursor: pointer;
+    opacity: .75;
+}
+
+.contacto textarea {
+    resize: none;
+    height: 10rem;
+}
+
+.table {
+    width: 100%;
+    font-size: 1.2rem;
+    text-align: center;
+    border: medium solid green;
+}
+
+.table, td, th {
+    border: medium solid green;
+}
+
+.table th {
+    background-color: var(--color-secundario);
+}
+
+.total {
+    font-weight: bold;
+    background-color: var(--color-claro);
+}
+
+.boton {
+    display: block;
+    width: 30%;
+    margin: 20px auto 0;
+    padding: 12px;
+    color: white;
+    background-color: var(--color-boton);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: .25rem;
+}
+
+.boton:hover {
+    opacity: .75;
+}
+
+a[target="_blank"] {
+    font-weight: bold;
+}
+
+a[href^="mailto"],
+a[href^="tel"] {
+    text-decoration: none;
+}
+
+.pie {
+    background-color: var(--color-oscuro);
+    color: white;
+    padding: 20px;
+}
+
+.pie-columnas {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.pie h3 {
+    color: var(--color-secundario);
+}
+
+.pie ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.pie a {
+    color: white;
+}
+
+.mapa {
+    width: 100%;
+    height: 180px;
+    border: 3px solid var(--color-secundario);
+}
+
+.derechos {
+    text-align: center;
+    background-color: rgb(0, 0, 0, .50);
+    padding: 10px;
+}
+
+/* =========================================================
+   CARRUSEL ESTÁTICO INFINITO CON FLECHAS (HOMBRE, MUJER, GALERÍA)
+   ========================================================= */
+
+.carrusel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+#hombre .tarjetas-genero,
+#mujer .tarjetas-genero,
+#galeria .galeria {
+    column-count: unset;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 16px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 12px 4px; /* Espacio arriba/abajo para que el hover no se corte */
+    scrollbar-width: none;
+}
+
+#hombre .tarjetas-genero::-webkit-scrollbar,
+#mujer .tarjetas-genero::-webkit-scrollbar,
+#galeria .galeria::-webkit-scrollbar {
+    display: none;
+}
+
+#hombre .tarjeta,
+#mujer .tarjeta {
+    width: 260px;
+    flex-shrink: 0;
+    margin-bottom: 0;
+}
+
+#hombre .foto-producto img,
+#mujer .foto-producto img {
+    object-fit: cover;
+}
+
+#galeria .galeria img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin-bottom: 0;
+}
+
+.flecha-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid var(--color-secundario);
+    background-color: var(--color-oscuro);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.flecha-carrusel:hover {
+    background-color: var(--color-secundario);
+    color: rgb(94, 54, 12);
+    transform: translateY(-50%) scale(1.08);
+}
+
+.flecha-izq {
+    left: -15px;
+}
+
+.flecha-der {
+    right: -15px;
+}
