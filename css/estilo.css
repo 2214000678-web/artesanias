@@ -534,3 +534,94 @@ a[href^="tel"] {
 .flecha-der {
     right: -15px;
 }
+/* =========================================================
+   CARRITO DE COMPRAS FUNCIONAL (PHP + sesiones)
+   ========================================================= */
+
+/* Formulario "Agregar al carrito" dentro de cada tarjeta */
+.form-agregar {
+    margin: 0;
+}
+
+.campo-cantidad {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: var(--color-principal);
+}
+
+.campo-cantidad input,
+.table input[type="number"] {
+    width: 80px;
+    padding: 7px;
+    font-size: 1rem;
+    border: 2px solid var(--color-secundario);
+    border-radius: .25rem;
+    background-color: white;
+    color: #3b2a20;
+}
+
+/* Tabla del carrito */
+.table small {
+    color: var(--color-principal);
+    font-size: .75em;
+}
+
+.table form {
+    margin: 0;
+}
+
+.inline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-carrito {
+    padding: 9px 13px;
+    border: 0;
+    border-radius: .25rem;
+    background-color: var(--color-boton);
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-carrito.secundario {
+    background-color: #6b7280;
+}
+
+.btn-carrito:hover {
+    opacity: .85;
+}
+
+h2.total {
+    margin: 20px 0 0;
+    padding: 10px;
+    border-radius: .25rem;
+}
+
+button.boton-finalizar {
+    border: 0;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Pantalla finalizar.php */
+.lista-resumen {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    font-size: 1.1rem;
+}
+
+/* Modo oscuro para los campos nuevos */
+body.modo-oscuro .campo-cantidad input,
+body.modo-oscuro .table input[type="number"] {
+    background-color: #2c2420;
+    color: #f5ebe0;
+}

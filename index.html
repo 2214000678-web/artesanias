@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
+    <script>try { if (localStorage.getItem("modoOscuro") === "1") document.body.classList.add("modo-oscuro"); } catch (e) {}</script>
     <header class="encabezado">
         <h1>Artesanías Hechas a Mano</h1>
 
@@ -59,7 +60,13 @@
                     <h3>Pulsera tejida clásica</h3>
                     <p class="precio">$70 MXN</p>
                     <p class="descripcion">Descripción: Tejida de hilos artesanales 100% algodón y colores oscuros de hilo de seda.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="1">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -69,7 +76,13 @@
                     <h3>Pulsera de ligas</h3>
                     <p class="precio">$50 MXN</p>
                     <p class="descripcion">Descripción: Pulcera de cuentas alusivas a la liga mexicana de su preferencia.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="2">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -79,7 +92,13 @@
                     <h3>Pulsera de cuentas negras</h3>
                     <p class="precio">$65 MXN</p>
                     <p class="descripcion">Descripción: Esferas de barro pintas y barnizadas de color de negro para adornar una masculina mano.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="3">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -89,7 +108,13 @@
                     <h3>Pulsera trenzada</h3>
                     <p class="precio">$60 MXN</p>
                     <p class="descripcion">Descripción: Hilos delgados entretejidos finamente para formar una solida pulcera de colores vibrantes.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="4">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
         </div>
 
@@ -103,7 +128,13 @@
                     <h3>Collar de hilo</h3>
                     <p class="precio">$90 MXN</p>
                     <p class="descripcion">Descripción: Collar sencillo y masculino de cordones negros y detalles en bronce.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="5">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -113,7 +144,13 @@
                     <h3>Collar de cuentas</h3>
                     <p class="precio">$110 MXN</p>
                     <p class="descripcion">Descripción: Collar de cuentas oscuras de materiales organicos.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="6">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
         </div>
 
@@ -127,7 +164,13 @@
                     <h3>Anillo de hilo</h3>
                     <p class="precio">$40 MXN</p>
                     <p class="descripcion">Descripción: Anillo de hilo tejido con cuentas doradas para hombre.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="7">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -137,7 +180,13 @@
                     <h3>Anillo de cuentas</h3>
                     <p class="precio">$55 MXN</p>
                     <p class="descripcion">Descripción: Anillo de cuentas oscuras de materiales organicos, delgados y finos.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="8">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
         </div>
 
@@ -151,7 +200,13 @@
                     <h3>Reloj con correa tejida</h3>
                     <p class="precio">$180 MXN</p>
                     <p class="descripcion">Descripción: Correas de hilos mexicanos tejidos de rigen natural.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="9">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -161,7 +216,13 @@
                     <h3>Reloj con correa de ligas</h3>
                     <p class="precio">$160 MXN</p>
                     <p class="descripcion">Descripción: Correas de ligas de colores para relojes.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="10">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
         </div>
     </section>
@@ -178,7 +239,13 @@
                     <h3>Pulsera tejida</h3>
                     <p class="precio">$60 MXN</p>
                     <p class="descripcion">Descripción: Pulsera tejida a mano con hilos de colores.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="11">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -188,7 +255,13 @@
                     <h3>Pulsera de cuentas</h3>
                     <p class="precio">$65 MXN</p>
                     <p class="descripcion">Descripción: Pulsera de cuentas coloridas de materiales organicos, emblematicos a el pasi de mexico.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="12">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -198,7 +271,13 @@
                     <h3>Pulsera de ligas de colores</h3>
                     <p class="precio">$50 MXN</p>
                     <p class="descripcion">Descripción: Pulcera de ligas plasticas de colores muy vibrantes y llamativos</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="13">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -208,7 +287,13 @@
                     <h3>Pulsera con dije</h3>
                     <p class="precio">$75 MXN</p>
                     <p class="descripcion">Descripción: Pulsera con dije de materiales organicos representando el corazon talavera</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="14">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
         </div>
 
@@ -222,7 +307,13 @@
                     <h3>Collar de cuentas</h3>
                     <p class="precio">$120 MXN</p>
                     <p class="descripcion">Descripción: Collar de cuentas oscuras de materiales organicos, delgados y finos.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="15">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -232,7 +323,13 @@
                     <h3>Collar de hilo</h3>
                     <p class="precio">$95 MXN</p>
                     <p class="descripcion">Descripción: Collar de hilo de materiales organicos, elegante y sencillo adornados con una flor ceramica.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="16">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
         </div>
@@ -247,7 +344,13 @@
                     <h3>Anillo de cuentas</h3>
                     <p class="precio">$45 MXN</p>
                     <p class="descripcion">Descripción: juego de anillos de cuentas de materiales organicos.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="17">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
 
                 <article class="tarjeta">
@@ -257,7 +360,13 @@
                     <h3>Anillo tejido</h3>
                     <p class="precio">$40 MXN</p>
                     <p class="descripcion">Descripción: Anillo tejido de materiales organicos.</p>
-                    <button type="button" class="boton-producto">Comprar</button>
+                    <form action="carrito_php/agregar.php" method="post" class="form-agregar">
+                        <input type="hidden" name="id" value="18">
+                        <label class="campo-cantidad">Cantidad
+                            <input type="number" name="cantidad" value="1" min="1" max="99" required>
+                        </label>
+                        <button type="submit" class="boton-producto">Agregar al carrito</button>
+                    </form>
                 </article>
         </div>
 
@@ -376,58 +485,16 @@
             <input type="text" name="nombre" placeholder="Nombre" pattern="^[A-Za-zÑñÁáÉéÍíÓóÚú\s]+$" title="El nombre solo acepta letras y espacios en blanco" required>
             <input type="tel" name="telefono" placeholder="Teléfono" pattern="^[0-9]{10}$" title="Escribe 10 dígitos" required>
             <input type="email" name="correo" placeholder="Correo electrónico" required>
-
-            <select name="producto" required>
-                <option value="">Selecciona un producto</option>
-                <option value="pulsera">Pulsera</option>
-                <option value="collar">Collar</option>
-                <option value="llavero">Llavero</option>
-                <option value="pulsera-caballero">Pulsera para caballero</option>
-            </select>
-
-            <input type="number" name="cantidad" placeholder="Cantidad" min="1" required>
-            <input type="text" name="color" placeholder="Color preferido">
             <textarea name="comentarios" rows="10" cols="30" placeholder="Escribe aquí tus comentarios" required></textarea>
 
-            <input type="submit" value="Enviar">
             <input type="reset" value="Limpiar">
         </form>
     </section>
     <section id="carrito" class="seccion">
         <h2>Carrito de venta</h2>
-        <table class="table">
-            <tr>
-                <th>Producto</th>
-                <th>Precio</th>
-                <th>Cantidad</th>
-                <th>Subtotal</th>
-            </tr>
-            <tr>
-                <td>Pulsera tejida</td>
-                <td>$60</td>
-                <td>2</td>
-                <td>$120</td>
-            </tr>
-            <tr>
-                <td>Collar de cuentas</td>
-                <td>$120</td>
-                <td>1</td>
-                <td>$120</td>
-            </tr>
-            <tr>
-                <td>Llavero de hilo</td>
-                <td>$45</td>
-                <td>3</td>
-                <td>$135</td>
-            </tr>
-            <tr class="total">
-                <td colspan="3">Total</td>
-                <td>$375</td>
-            </tr>
-        </table>
-        <p class="centro">
-            <a href="#contacto" class="boton">Finalizar compra</a>
-        </p>
+        <div id="carrito-contenido">
+            <p class="centro">Cargando carrito…</p>
+        </div>
     </section>
     <footer class="pie">
         <div class="pie-columnas">
@@ -461,6 +528,17 @@
                 </ul>
                 <h3>Nos ubicamos en: </h3>
                 <a href="https://www.google.maps.com/">Aguascalientes, México</a>
+                <div style="margin-top: 10px;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1539.8996153825476!2d-102.29561609312265!3d21.883649754222617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8429ee634373047d%3A0x7636fe08df2996f!2sCentro%20Comercial%20El%20Pari%C3%A1n!5e0!3m2!1ses-419!2smx!4v1795639605395!5m2!1ses-419!2smx" 
+                        class="mapa"
+                        width="100%" 
+                        height="200" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
             </div>
 
         </div>
@@ -470,9 +548,28 @@
     <script>
         // 1. Modo oscuro
         const switchOscuro = document.getElementById('toggle-oscuro');
+        switchOscuro.checked = document.body.classList.contains('modo-oscuro');
         switchOscuro.addEventListener('change', () => {
             document.body.classList.toggle('modo-oscuro', switchOscuro.checked);
+            // Se recuerda la elección porque el carrito recarga la página.
+            try { localStorage.setItem('modoOscuro', switchOscuro.checked ? '1' : '0'); } catch (e) {}
         });
+
+        // 1b. Carrito: el servidor (PHP + sesión) entrega el contenido de la sección
+        function cargarCarrito() {
+            const caja = document.getElementById('carrito-contenido');
+            fetch('carrito_php/carrito.php', { cache: 'no-store', credentials: 'same-origin' })
+                .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+                .then(html => {
+                    if (html.indexOf('<?php') !== -1) throw new Error('php');
+                    caja.innerHTML = html;
+                })
+                .catch(() => {
+                    caja.innerHTML = '<p class="centro">El carrito necesita un servidor con PHP. Abre el sitio desde http://localhost/artesanias/</p>';
+                });
+        }
+        cargarCarrito();
+        window.addEventListener('pageshow', e => { if (e.persisted) cargarCarrito(); });
 
         // 2. Carrusel estático infinito en AMBAS direcciones con flechas
         document.querySelectorAll('#hombre .tarjetas-genero, #mujer .tarjetas-genero, #galeria .galeria').forEach(pista => {
@@ -539,6 +636,99 @@
                 pista.scrollBy({ left: -paso, behavior: 'smooth' });
             });
         });
+    </script>
+
+    <!-- Notificación flotante de compra realizada -->
+    <div id="notificacion-compra" style="
+        display: none;
+        position: fixed;
+        top: 25px;
+        right: 25px;
+        background-color: #2e7d32;
+        color: #ffffff;
+        padding: 16px 24px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        font-family: 'Raleway', sans-serif;
+        font-size: 16px;
+        z-index: 9999;
+        align-items: center;
+        gap: 10px;
+    ">
+        <span>✅ <strong>¡Compra realizada con éxito!</strong> Gracias por tu pedido.</span>
+    </div>
+
+    <script>
+        (function() {
+            const parametros = new URLSearchParams(window.location.search);
+            if (parametros.get('compra') === 'exitosa') {
+                const alerta = document.getElementById('notificacion-compra');
+                if (alerta) {
+                    alerta.style.display = 'flex';
+                    window.history.replaceState({}, document.title, window.location.pathname);
+                    setTimeout(() => {
+                        alerta.style.display = 'none';
+                    }, 4000);
+                }
+            }
+        })();
+    </script>
+
+    <!-- Notificación flotante de advertencia / compra -->
+    <div id="notificacion-aviso" style="
+        display: none;
+        position: fixed;
+        top: 25px;
+        right: 25px;
+        background-color: #c62828;
+        color: #ffffff;
+        padding: 16px 24px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        font-family: 'Raleway', sans-serif;
+        font-size: 16px;
+        z-index: 9999;
+        align-items: center;
+        gap: 10px;
+        max-width: 380px;
+    ">
+        <span id="notificacion-aviso-texto">⚠️ Por favor completa todos los campos obligatorios del formulario de Contacto antes de realizar tu compra.</span>
+    </div>
+
+    <script>
+        (function() {
+            function mostrarAvisoFormulario(mensaje) {
+                const alerta = document.getElementById('notificacion-aviso');
+                const texto = document.getElementById('notificacion-aviso-texto');
+                if (alerta && texto) {
+                    texto.innerHTML = mensaje;
+                    alerta.style.display = 'flex';
+                    clearTimeout(window._avisoTimer);
+                    window._avisoTimer = setTimeout(() => {
+                        alerta.style.display = 'none';
+                    }, 4500);
+                }
+            }
+
+            // Interceptar el envío del formulario de finalizar compra en el carrito
+            document.addEventListener('submit', function(e) {
+                const form = e.target;
+                if (form && form.getAttribute('action') === 'carrito_php/finalizar.php') {
+                    const formContacto = document.querySelector('#contacto form.contacto');
+                    if (formContacto && !formContacto.checkValidity()) {
+                        e.preventDefault();
+                        mostrarAvisoFormulario('⚠️ <strong>Formulario incompleto:</strong> Completa los datos en la sección de <em>Contacto</em> antes de finalizar tu compra.');
+                        const seccionContacto = document.getElementById('contacto');
+                        if (seccionContacto) {
+                            seccionContacto.scrollIntoView({ behavior: 'smooth' });
+                        }
+                        setTimeout(() => {
+                            formContacto.reportValidity();
+                        }, 500);
+                    }
+                }
+            });
+        })();
     </script>
 </body>
 </html>
